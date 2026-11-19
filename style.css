@@ -25,7 +25,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 30px;
+  margin-inline: 150px;
+  margin-block: 30px;
   padding: 5px;
   background-color: white;
   color: black;
@@ -54,6 +55,7 @@ body {
   padding: 10px;
   border-radius: 30px;
   background-color: var(--color-primary);
+  cursor: pointer;
 }
 
 /* Section 1 */
@@ -64,6 +66,8 @@ body {
   align-items: center;
   gap: 50px;
   padding: 20px;
+  margin-inline: 150px;
+  margin-block: 30px;
 }
 
 .part {
@@ -79,6 +83,7 @@ span {
   border: 1px solid var(--color-primary);
   color: var(--text-white);
   margin-bottom: 10px;
+  cursor: pointer;
 }
 .info {
   background-color: var(--border-color);
@@ -101,11 +106,19 @@ p {
 .btnDiv button {
   width: 150px;
 }
-#btnCont {
+.btnCont {
+  padding: 10px;
+  border-radius: 30px;
   background-color: transparent;
   border: 1px solid var(--color-primary);
   color: var(--text-white);
   margin-bottom: 10px;
+  cursor: pointer;
+}
+.btnCont:hover {
+  background-color: var(--color-primary);
+
+  transition: all ease 0.5s;
 }
 
 /* section2 */
@@ -114,6 +127,8 @@ p {
   justify-content: center;
   align-items: center; */
   padding: 30px;
+  margin-inline: 100px;
+  margin-block: 30px;
 }
 .smallTitle {
   padding: 10px;
@@ -144,4 +159,8 @@ p {
 }
 .progress span {
   color: var(--text-white);
+}
+
+/* section3 */
+.section3 {
 }
