@@ -1,292 +1,291 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Portfolio | Landry Ngachou</title>
+
     <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
   </head>
+
   <body>
     <header class="header">
-      <img src="img/Logo orange et noir Ngachou (1).png" alt="" />
-      <nav class="navbar">
+      <img src="img/Logo orange et noir Ngachou (1).png" alt="Logo Ngachou" />
+
+      <nav class="navbar" id="navbar">
         <a href="#">Home</a>
-        <a href="#">Service</a>
-        <a href="#">Portfolio</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
+        <a href="#services">Service</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="navbar"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
       <button class="btn">Get A Quote</button>
     </header>
 
-    <!-- section 1 -->
-    <section class="section1">
-      <div class="profil">
-        <img src="img/Portrait professionnel en cercle graphique.png" alt="" />
-      </div>
-      <div class="part">
-        <button class="btn" id="btn">About Me</button>
-        <h1>
-          Get website that will make a lasting impression on your
-          <span>audience</span>!
-        </h1>
-        <p class="small">
-          I'm a web developper passionate about creating modern and
-          user-ffriendly websites for a better online experience.
-        </p>
-
-        <div class="info">
-          <div class="name">
-            <h2>Name</h2>
-            <p>Landry Ngachou</p>
-          </div>
-
-          <div class="exp">
-            <h2>Expereince</h2>
-            <p>3+ Years</p>
-          </div>
-
-          <div class="email">
-            <h2>Email</h2>
-            <p>landryngachou06@gmail.com</p>
-          </div>
-
-          <div class="location">
-            <h2>Location</h2>
-            <p>Ngaoundere</p>
-          </div>
-        </div>
-        <div class="btnDiv">
-          <button class="btn">Download CV</button>
-          <button class="btnCont">Contact Me</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- section2 -->
-    <section class="section2">
-      <div class="smallTitle">
-        <h1>My Work <span>Skills</span></h1>
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
-          dignissimos commodi tempora corporis quibusdam illo veritatis aperiam
-        </p>
-      </div>
-
-      <div class="divCard">
-        <!-- cards -->
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
+    <main>
+      <section class="section1" id="about">
+        <div class="profil">
+          <img
+            src="img/Portrait professionnel en cercle graphique.png"
+            alt="Portrait de Landry Ngachou"
+          />
         </div>
 
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
+        <div class="part">
+          <button class="btn" id="btn">About Me</button>
 
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
+          <h1>
+            Get website that will make a lasting impression on your
+            <span>audience</span>!
+          </h1>
 
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
+          <p class="small">
+            I'm a web developer passionate about creating modern and
+            user-friendly websites for a better online experience.
+          </p>
 
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
-
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
-
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
-
-        <div class="cards">
-          <div class="imgText">
-            <img src="img/figma.png" alt="" />
-            <p>Figma</p>
-          </div>
-          <div class="progress">
-            <span> 98% </span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- section3 -->
-    <section class="section3">
-      <div class="smallTitle">
-        <h1>My<span>Service</span></h1>
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
-          dignissimos commodi tempora corporis quibusdam illo veritatis aperiam
-        </p>
-      </div>
-
-      <div class="Service">
-        <div class="serviceCard">
-          <p>UI/UX Design</p>
-          <img src="img/service_ui_ux.jpg" alt="" />
-        </div>
-        <div class="serviceCard">
-          <p>UI/UX Design</p>
-          <img src="img/service_ui_ux.jpg" alt="" />
-        </div>
-        <div class="serviceCard">
-          <p>UI/UX Design</p>
-          <img src="img/service_ui_ux.jpg" alt="" />
-        </div>
-
-        <!-- <div class="serviceCard">
-          <p>UI/UX Design</p>
-          <img src="img/service_ui_ux.jpg" alt="" />
-        </div>
-        <div class="serviceCard">
-          <p>UI/UX Design</p>
-          <img src="img/service_ui_ux.jpg" alt="" />
-        </div>
-        <div class="serviceCard">
-          <p>UI/UX Design</p>
-          <img src="img/service_ui_ux.jpg" alt="" />
-        </div> -->
-      </div>
-
-      <div class="btnSlide">
-        <button class="btnLeft"><</button>
-        <button class="btnRight">></button>
-      </div>
-    </section>
-
-    <!-- section4 -->
-
-    <!-- section4 -->
-    <section class="section4">
-      <div class="smallTitle">
-        <h1>What My <span>Clients Say</span></h1>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut, velit
-          tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-        </p>
-      </div>
-
-      <div class="client">
-        <div class="clientCard">
-          <p class="stars">★★★★★</p>
-
-          <div class="headerCard">
-            <div class="profilInfo">
-              <span class="smallprofil">R</span>
-              <div>
-                <h3>Robert J.</h3>
-                <small>CEO of Armeta</small>
-              </div>
+          <div class="info">
+            <div class="name">
+              <h2>Name</h2>
+              <p>Landry Ngachou</p>
             </div>
-            <h1 class="quote">“</h1>
+
+            <div class="exp">
+              <h2>Experience</h2>
+              <p>3+ Years</p>
+            </div>
+
+            <div class="email">
+              <h2>Email</h2>
+              <p>landryngachou06@gmail.com</p>
+            </div>
+
+            <div class="location">
+              <h2>Location</h2>
+              <p>Ngaoundere</p>
+            </div>
           </div>
 
-          <p class="description">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          <div class="btnDiv">
+            <button class="btn">Download CV</button>
+            <button class="btnCont">Contact Me</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section2" id="skills">
+        <div class="smallTitle">
+          <h1>My Work <span>Skills</span></h1>
+          <p>
+            My technical skills and tools that help me build modern, responsive
+            and user-friendly applications.
           </p>
         </div>
 
-        <div class="clientCard">
-          <p class="stars">★★★★★</p>
-
-          <div class="headerCard">
-            <div class="profilInfo">
-              <span class="smallprofil">J</span>
-              <div>
-                <h3>Janica Z.</h3>
-                <small>Designer</small>
-              </div>
+        <div class="divCard">
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="Figma" />
+              <p>Figma</p>
             </div>
-            <h1 class="quote">“</h1>
+            <div class="progress"><span>98%</span></div>
           </div>
 
-          <p class="description">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="HTML" />
+              <p>HTML</p>
+            </div>
+            <div class="progress"><span>95%</span></div>
+          </div>
+
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="CSS" />
+              <p>CSS</p>
+            </div>
+            <div class="progress"><span>90%</span></div>
+          </div>
+
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="JavaScript" />
+              <p>JavaScript</p>
+            </div>
+            <div class="progress"><span>85%</span></div>
+          </div>
+
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="React" />
+              <p>React.js</p>
+            </div>
+            <div class="progress"><span>85%</span></div>
+          </div>
+
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="Node.js" />
+              <p>Node.js</p>
+            </div>
+            <div class="progress"><span>80%</span></div>
+          </div>
+
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="MongoDB" />
+              <p>MongoDB</p>
+            </div>
+            <div class="progress"><span>80%</span></div>
+          </div>
+
+          <div class="cards">
+            <div class="imgText">
+              <img src="img/figma.png" alt="Git" />
+              <p>Git & GitHub</p>
+            </div>
+            <div class="progress"><span>85%</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section3" id="services">
+        <div class="smallTitle">
+          <h1>My <span>Services</span></h1>
+          <p>
+            I provide creative and technical solutions to help businesses
+            establish a strong digital presence.
           </p>
         </div>
 
-        <div class="clientCard">
-          <p class="stars">★★★★★</p>
-
-          <div class="headerCard">
-            <div class="profilInfo">
-              <span class="smallprofil">J</span>
-              <div>
-                <h3>Justin B.</h3>
-                <small>Developer</small>
-              </div>
-            </div>
-            <h1 class="quote">“</h1>
+        <div class="Service">
+          <div class="serviceCard">
+            <p>UI/UX Design</p>
+            <img src="img/service_ui_ux.jpg" alt="UI UX Design" />
           </div>
 
-          <p class="description">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          <div class="serviceCard">
+            <p>Web Development</p>
+            <img src="img/service_ui_ux.jpg" alt="Web Development" />
+          </div>
+
+          <div class="serviceCard">
+            <p>Web Security</p>
+            <img src="img/service_ui_ux.jpg" alt="Web Security" />
+          </div>
+        </div>
+
+        <div class="btnSlide">
+          <button class="btnLeft">&lt;</button>
+          <button class="btnRight">&gt;</button>
+        </div>
+      </section>
+
+      <section class="section4">
+        <div class="smallTitle">
+          <h1>What My <span>Clients Say</span></h1>
+          <p>
+            Discover what clients and collaborators think about working with me.
           </p>
         </div>
-      </div>
-    </section>
 
-    <footer class="footer">
+        <div class="client">
+          <div class="clientCard">
+            <p class="stars">★★★★★</p>
+
+            <div class="headerCard">
+              <div class="profilInfo">
+                <span class="smallprofil">R</span>
+                <div>
+                  <h3>Robert J.</h3>
+                  <small>CEO of Armeta</small>
+                </div>
+              </div>
+              <h1 class="quote">“</h1>
+            </div>
+
+            <p class="description">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+
+          <div class="clientCard">
+            <p class="stars">★★★★★</p>
+
+            <div class="headerCard">
+              <div class="profilInfo">
+                <span class="smallprofil">J</span>
+                <div>
+                  <h3>Janica Z.</h3>
+                  <small>Designer</small>
+                </div>
+              </div>
+              <h1 class="quote">“</h1>
+            </div>
+
+            <p class="description">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+
+          <div class="clientCard">
+            <p class="stars">★★★★★</p>
+
+            <div class="headerCard">
+              <div class="profilInfo">
+                <span class="smallprofil">J</span>
+                <div>
+                  <h3>Justin B.</h3>
+                  <small>Developer</small>
+                </div>
+              </div>
+              <h1 class="quote">“</h1>
+            </div>
+
+            <p class="description">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
       <div class="footer-container">
         <div class="footer-about">
           <div class="logo">
-            <span class="logo-icon">SK</span>
-            <span class="logo-text">Saira</span>
+            <span class="logo-icon">N</span>
+            <span class="logo-text">Ngachou</span>
           </div>
 
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-            tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+            Passionate web developer creating modern digital experiences through
+            creativity, technology and innovation.
           </p>
         </div>
 
@@ -294,27 +293,26 @@
           <h3>Navigation</h3>
           <ul>
             <li><a href="#">Home</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Portfolio</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
 
         <div class="footer-contact">
           <h3>Contact</h3>
           <ul>
-            <li><span>☎</span> +(234) 567-8900</li>
-            <li><span>✉</span> example@example.com</li>
-            <li><span>⌖</span> Kazipur, Sirajganj, BD</li>
-            <li><span>◷</span> foxhomes.com</li>
-            <li><span>◷</span> Mon - Fri / 8am-10pm</li>
+            <li><span>☎</span> +237 Your Phone</li>
+            <li><span>✉</span> landryngachou06@gmail.com</li>
+            <li><span>⌖</span> Ngaoundere, Cameroon</li>
+            <li><span>◷</span> Available for projects</li>
           </ul>
         </div>
 
         <div class="footer-newsletter">
           <h3>Get the latest information</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p>Let's stay connected and build something great.</p>
 
           <form class="newsletter-form">
             <input type="email" placeholder="Your email" />
@@ -331,7 +329,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>Copyright © 2024 Saira By Foxhomes. All Rights Reserved.</p>
+        <p>Copyright © 2026 Landry Ngachou. All Rights Reserved.</p>
 
         <div class="footer-legal">
           <a href="#">Terms &amp; Service</a>
